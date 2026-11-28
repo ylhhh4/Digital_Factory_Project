@@ -1,6 +1,19 @@
 # Digital_Factory
 https://github.com/ylhhh4/Digital_Factory_Project
 
+## Environment Setup
+
+Activate the Conda environment before running any scripts below:
+
+```bash
+conda activate df-vebjs
+```
+
+**Note (Git Bash on Windows):** If `conda activate` is not initialized in Git Bash, run:
+```bash
+source /d/Anaconda/etc/profile.d/conda.sh && conda activate df-vebjs
+```
+
 ## Pilot Test
 
 ### To run
