@@ -5,13 +5,15 @@ https://github.com/ylhhh4/Digital_Factory_Project
 
 ### To run
 
+**Linux / Macos / Git Bash:**
 ```bash
 python vebjs_yolo.py veb2yolo 11106655_pallet_part00_phase20/pilot/M*.json -o 11106655_pallet_part00_phase20 --task both --rename K05=pallet_part00_phase20 K06=pallet_part00_phase20 K06_copy1=pallet_part00_phase20 K06_copy2=pallet_part00_phase20 K06_copy3=pallet_part00_phase20
 ```
 
 or
 
-```bash
+**Powershell:**
+```powershell
 python vebjs_yolo.py veb2yolo (Get-ChildItem "11106655_pallet_part00_phase20/pilot/M*.json").FullName -o 11106655_pallet_part00_phase20 --task both --rename K05=pallet_part00_phase20 K06=pallet_part00_phase20 K06_copy1=pallet_part00_phase20 K06_copy2=pallet_part00_phase20 K06_copy3=pallet_part00_phase20
 ```
 
@@ -48,13 +50,15 @@ jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 
 ### To run
 
+**Linux / Macos / Git Bash:**
 ```bash
 python vebjs_yolo.py veb2yolo 11106655_pallet_part00_phase20/generation/M*.json -o 11106655_pallet_part00_phase20 --task both --rename K05=pallet_part00_phase20 K06=pallet_part00_phase20 K06_copy1=pallet_part00_phase20 K06_copy2=pallet_part00_phase20 K06_copy3=pallet_part00_phase20
 ```
 
 or
 
-```bash
+**Powershell:**
+```powershell
 python vebjs_yolo.py veb2yolo (Get-ChildItem "11106655_pallet_part00_phase20/generation/M*.json").FullName -o 11106655_pallet_part00_phase20 --task both --rename K05=pallet_part00_phase20 K06=pallet_part00_phase20 K06_copy1=pallet_part00_phase20 K06_copy2=pallet_part00_phase20 K06_copy3=pallet_part00_phase20
 ```
 
