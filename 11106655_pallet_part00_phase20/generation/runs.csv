@@ -4,9 +4,9 @@ M1_r02,M1,M1_r02.json,96,,,,,22.5,337.5,45,10,80,35,1.5,7.5,2,1,Target K05 in ra
 M2_r01,M2,M2_r01_k2.json,0,,,,,,,,,,,,,,2,Manual 2 copies off-centre
 M2_r02,M2,M2_r02_k3.json,0,,,,,,,,,,,,,,3,Manual 3 copies off-centre + border crop
 M2_r03,M2,M2_r03_k4.json,0,,,,,,,,,,,,,,4,Manual 4 copies off-centre + border crop
-M2_r041,M2,M2_r041_k5.json,0,,,,,,,,,,,,,,5,Behind the racks
-M2_r042,M2,M2_r042_k5.json,0,,,,,,,,,,,,,,5,Near MT2
-M2_r043,M2,M2_r043_k5.json,0,,,,,,,,,,,,,,5,Between the two machines
+M2_r041,M2,M2_r041_k5.json,26,,,,,,,,,,,,,,5,Behind the racks
+M2_r042,M2,M2_r042_k5.json,26,,,,,,,,,,,,,,5,Near MT2
+M2_r043,M2,M2_r043_k5.json,26,,,,,,,,,,,,,,5,Between the two machines
 M3_r01,M3,M3_r01_seed11.json,96,plane,11,0.3,0.5,0,315,45,15,75,30,2,8,3,1,Artificial plane background seed 11
 M3_r02,M3,M3_r02_seed25.json,96,plane,25,0.5,0.7,0,315,45,15,75,30,2,8,3,1,Artificial plane background seed 25
 M3_r03,M3,M3_r03_seed39.json,96,plane,39,0.7,0.4,0,315,45,15,75,30,2,8,3,1,Artificial plane background seed 39
