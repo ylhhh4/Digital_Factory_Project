@@ -37,3 +37,11 @@ https://digital-factory.io/vebjs/?inputscene=https://raw.githubusercontent.com/y
 source /d/Anaconda/etc/profile.d/conda.sh && conda activate df-vebjs
 jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 ```
+
+## Full-Scale Test
+
+### To run
+
+```bash
+python vebjs_yolo.py veb2yolo 11106655_pallet_part00_phase20/generation/M*.json -o 11106655_pallet_part00_phase20 --task both --rename K05=pallet_part00_phase20 K06=pallet_part00_phase20 K06_copy1=pallet_part00_phase20 K06_copy2=pallet_part00_phase20 K06_copy3=pallet_part00_phase20
+```
