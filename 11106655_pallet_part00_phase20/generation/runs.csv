@@ -7,12 +7,12 @@ M2_r03,M2,M2_r03_k4.json,0,,,,,,,,,,,,,,4,Manual 4 copies off-centre + border cr
 M2_r041,M2,M2_r041_k5.json,26,,,,,,,,,,,,,,5,Behind the racks
 M2_r042,M2,M2_r042_k5.json,26,,,,,,,,,,,,,,5,Near MT2
 M2_r043,M2,M2_r043_k5.json,26,,,,,,,,,,,,,,5,Between the two machines
-M3_r01,M3,M3_r01_seed11.json,96,plane,11,0.3,0.5,0,315,45,15,75,30,2,8,2,1,Artificial plane background seed 11
-M3_r02,M3,M3_r02_seed25.json,96,plane,25,0.7,0.8,0,315,45,15,75,30,1.2,4.8,1.2,1,Artificial plane background seed 25
-M3_r03,M3,M3_r03_seed39.json,96,plane,39,1,0.2,0,315,45,15,75,30,1.5,6,1.5,1,Artificial plane background seed 39
-M4_r01,M4,M4_r01_seed12.json,96,cylinder,12,0.3,0.5,0,315,45,15,75,30,2,8,2,1,Artificial cylinder background seed 12
-M4_r02,M4,M4_r02_seed28.json,96,cylinder,28,0.7,0.8,0,315,45,15,75,30,1.2,4.8,1.2,1,Artificial cylinder background seed 28
-M4_r03,M4,M4_r03_seed44.json,96,cylinder,44,1,0.2,0,315,45,15,75,30,1.5,6,1.5,1,Artificial cylinder background seed 44
+M3_r01,M3,M3_r01_seed103.json,72,plane,103,0.3,0.4,0,315,45,15,75,30,1.2,4.2,1.5,1,Artificial plane background seed 11
+M3_r02,M3,M3_r02_seed202.json,72,plane,202,0.6,0.7,15,330,45,20,80,30,1.4,4.4,1.5,1,Artificial plane background seed 25
+M3_r03,M3,M3_r03_seed303.json,72,plane,303,0.9,1,30,345,45,10,70,30,1.6,4.6,1.5,1,Artificial plane background seed 39
+M4_r01,M4,M4_r01_seed104.json,72,cylinder,104,0.3,0.4,0,315,45,15,75,30,1.2,4.2,1.5,1,Artificial cylinder background seed 12
+M4_r02,M4,M4_r02_seed208.json,72,cylinder,208,0.6,0.7,15,330,45,20,80,30,1.4,4.4,1.5,1,Artificial cylinder background seed 28
+M4_r03,M4,M4_r03_seed306.json,72,cylinder,306,0.9,1,30,345,45,10,70,30,1.6,4.6,1.5,1,Artificial cylinder background seed 44
 M5_r01,M5,M5_r01_seed101.json,72,sphere,101,0.1,0.9,0,315,45,15,75,30,1.2,3.6,1.2,1,Artificial sphere background seed 13
 M5_r02,M5,M5_r02_seed205.json,72,sphere,205,0.8,0.2,22.5,337.5,45,10,80,35,1.5,4.5,1.5,1,Artificial sphere background seed 29
 M5_r03,M5,M5_r03_seed309.json,72,sphere,309,1,1,0,315,45,20,80,30,1.8,5.4,1.8,1,Artificial sphere background seed 45
