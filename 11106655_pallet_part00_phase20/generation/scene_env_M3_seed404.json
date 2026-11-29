@@ -7,9 +7,9 @@
       "betaMin": 15,
       "betaMax": 75,
       "betaStep": 30,
-      "radiusFactorMin": 1.0,
-      "radiusFactorMax": 2.2,
-      "radiusFactorStep": 0.6
+      "radiusFactorMin": 1.5,
+      "radiusFactorMax": 4.5,
+      "radiusFactorStep": 1.5
     },
     "background": {
       "surfaceMode": "plane",
