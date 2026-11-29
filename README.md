@@ -8,7 +8,7 @@ Digital_Factory_Project/
 ├── vebjs_yolo.py                        # VEB.js JSON to YOLO format converter & visual inspection tool
 ├── analysis.ipynb                       # Automated dataset quality validation (R1–R11 requirements)
 ├── FMS-02_M2.json                       # Custom M2 multi-instance scene configuration
-├── FMS-02_mod.json                      # Base scene configuration
+├── FMS-02.json                          # Base scene configuration
 ├── scene_env_M*.json                    # Environment & camera sampling configs for modes M1–M5
 └── 11106655_pallet_part00_phase20/
     ├── pilot/                           # Pilot test raw JSON exports
@@ -34,11 +34,11 @@ pip install numpy opencv-python pillow imagehash jupyter nbconvert matplotlib pa
 ## 3. Data Generation in VEB.js
 
 1. Open VEB.js using the scene URL:
+   - **Base Scene:**  
+     https://digital-factory.io/vebjs/?inputscene=https://murgo-polimi.github.io/VEB.js-FMS-00/scenes/UC/FMS-02.json&repoMod3d=https://murgo-polimi.github.io/VEB.js-FMS-00/models/FMS/GLB/
    - **Custom M2 Multi-Instance Scene:**  
      https://digital-factory.io/vebjs/?inputscene=https://raw.githubusercontent.com/ylhhh4/Digital_Factory_Project/main/FMS-02_M2.json&repoMod3d=https://murgo-polimi.github.io/VEB.js-FMS-00/models/FMS/GLB/
-   - **Base Scene:**  
-     https://digital-factory.io/vebjs/?inputscene=https://raw.githubusercontent.com/ylhhh4/Digital_Factory_Project/main/FMS-02_mod.json&repoMod3d=https://murgo-polimi.github.io/VEB.js-FMS-00/models/FMS/GLB/
-2. Load the corresponding environment configuration files (`scene_env_M*.json`) for each generation mode (**M1–M5** and **Auto**) and export the generated `.json` files into `11106655_pallet_part00_phase20/generation/`.
+2. Load the corresponding environment configuration files (`scene_env_M*.json`) for each generation mode (**M1–M5**) and export the generated `.json` files into `11106655_pallet_part00_phase20/generation/`.
 
 ---
 
