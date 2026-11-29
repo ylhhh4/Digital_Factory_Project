@@ -35,12 +35,6 @@ python vebjs_yolo.py veb2yolo (Get-ChildItem "11106655_pallet_part00_phase20/pil
 python vebjs_yolo.py show 11106655_pallet_part00_phase20 -n 30 -o overlays_pilot
 ```
 
-### To check the distribution of the images
-
-```bash
-python check_dist.py
-```
-
 ### How to clone objects in M2 mode
 
 Modify the json file or use Ontology
