@@ -9,4 +9,4 @@ R7,Position in frame,"Outer >=3%, Centre <=50%","MinOuter=0.9%, Centre=68.5%",FA
 R8,Truncation share,5.0–15.0% of instances,8.20%,PASS
 R9,Minimum box size,>= 16.0 px short side,2.00 px,FAIL
 R10,Label quality,"0 errors, diff <= 2.0 px","0 errors, max diff=31.00 px",FAIL
-R11,Near-duplicate rate,<= 2.0% (pHash <= 5),42.83%,FAIL
+R11,Near-duplicate rate,<= 2.0% (pHash <= 5),36.52%,FAIL
