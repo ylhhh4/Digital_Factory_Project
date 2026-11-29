@@ -7,15 +7,15 @@
       "betaMin": 15,
       "betaMax": 75,
       "betaStep": 30,
-      "radiusFactorMin": 2,
-      "radiusFactorMax": 8,
-      "radiusFactorStep": 2
+      "radiusFactorMin": 1.5,
+      "radiusFactorMax": 6,
+      "radiusFactorStep": 1.5
     },
     "background": {
       "surfaceMode": "cylinder",
       "seed": 44,
-      "jitterRatio": 0.3,
-      "materialVariation": 0.5
+      "jitterRatio": 1.0,
+      "materialVariation": 0.2
     }
   }
 }
