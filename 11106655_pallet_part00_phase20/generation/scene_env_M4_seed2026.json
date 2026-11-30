@@ -1,0 +1,21 @@
+{
+  "datagen": {
+    "cam": {
+      "alphaMin": 15,
+      "alphaMax": 330,
+      "alphaStep": 45,
+      "betaMin": 20,
+      "betaMax": 80,
+      "betaStep": 30,
+      "radiusFactorMin": 6.5,
+      "radiusFactorMax": 7.2,
+      "radiusFactorStep": 0.7
+    },
+    "background": {
+      "surfaceMode": "plane",
+      "seed": 2026,
+      "jitterRatio": 0.95,
+      "materialVariation": 0.95
+    }
+  }
+}

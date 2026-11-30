@@ -74,6 +74,12 @@ Execute the analysis notebook to verify all 11 dataset requirements (**R1–R11*
 jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 ```
 
+```bash
+python build_final_1000.py
+```
+
+
+
 ---
 
 ## 5. Pilot Test (Optional Quick Verification)
