@@ -124,7 +124,7 @@ If you wish to regenerate the raw JSON exports directly in Chrome using VEB.js:
 
 ## 5. Expected Verification Results
 
-After completing Section 3, `report_figures/summary_table.csv` and `Writing/analysis_final.ipynb` will report **PASS** on all 11 requirements:
+After completing Section 3, `report_figures/summary_table.csv` and `analysis_final.ipynb` will report **PASS** on all 11 requirements:
 
 | Req | Metric | Target | Expected Measured Result | Status |
 | :--- | :--- | :--- | :--- | :--- |
