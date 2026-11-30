@@ -1,7 +1,10 @@
 run_id,mode,export_file,n_images,surface_mode,seed,jitterRatio,materialVariation,alphaMin,alphaMax,alphaStep,betaMin,betaMax,betaStep,radiusFactorMin,radiusFactorMax,radiusFactorStep,n_tagged_copies,notes
 M1_r01,M1,M1_r01.json,96,,,,,0,315,45,15,75,30,2,8,2,1,Target K06 in rack L2_S7
 M1_r02,M1,M1_r02.json,96,,,,,22.5,337.5,45,10,80,35,1.5,7.5,2,1,Target K05 in rack L1_S16
-M2_r01,M2,M2_r01_k2.json,0,,,,,,,,,,,,,,2,Manual 2 copies off-centre
+M2_r011,M2,M2_r011_k2.json,40,,,,,,,,,,,,,,2,
+M2_r012,M2,M2_r012_k2.json,40,,,,,,,,,,,,,,2,
+M2_r013,M2,M2_r013_k2.json,40,,,,,,,,,,,,,,2,
+M2_r014,M2,M2_r014_k2.json,40,,,,,,,,,,,,,,2,
 M2_r021,M2,M2_r021_k3.json,24,,,,,,,,,,,,,,3,
 M2_r022,M2,M2_r022_k3.json,24,,,,,,,,,,,,,,3,
 M2_r023,M2,M2_r023_k3.json,24,,,,,,,,,,,,,,3,
