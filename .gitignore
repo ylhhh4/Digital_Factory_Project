@@ -227,11 +227,16 @@ __marimo__/
 !11106655_pallet_part00_phase20/generation/scene_env_*.json
 11106655_pallet_part00_phase20/pilot/*.json
 !11106655_pallet_part00_phase20/pilot/scene_env_*.json
+11106655_pallet_part00_phase20_final/generation/*.json
+!11106655_pallet_part00_phase20_final/generation/scene_env_*.json
 
 # 2. 排除批量生成的图像与海量标签文件
 11106655_pallet_part00_phase20/images/
 11106655_pallet_part00_phase20/labels/
 11106655_pallet_part00_phase20/labels_seg/
+11106655_pallet_part00_phase20_final/images/
+11106655_pallet_part00_phase20_final/labels/
+11106655_pallet_part00_phase20_final/labels_seg/
 
 # 3. 排除可视化抽检图与最终打包文件
 overlays*/
